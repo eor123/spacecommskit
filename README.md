@@ -6,7 +6,7 @@
 [![Platform: Windows](https://img.shields.io/badge/Platform-Windows-blue)](https://github.com/eor123/spacecommskit)
 [![Hardware: CC1110](https://img.shields.io/badge/SCK--915-CC1110%20915MHz-green)](https://github.com/eor123/spacecommskit)
 [![Hardware: CC1352P](https://img.shields.io/badge/SCK--2400-CC1352P%202.4GHz-blue)](https://github.com/eor123/spacecommskit)
-[![Version: 1.3.0](https://img.shields.io/badge/Version-1.2.0-orange)](https://github.com/eor123/spacecommskit)
+[![Version: 1.3.0](https://img.shields.io/badge/Version-1.3.0-orange)](https://github.com/eor123/spacecommskit)
 
 This repository is home to **two RF communications platforms** and a shared payload board:
 
